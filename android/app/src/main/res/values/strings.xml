@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">BallerinaS</string>
+    <string name="title_activity_main">BallerinaS</string>
+    <string name="package_name">com.glisangeli.ballerinas</string>
+    <string name="custom_url_scheme">com.glisangeli.ballerinas</string>
+</resources>

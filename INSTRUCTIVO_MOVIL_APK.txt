@@ -1,0 +1,33 @@
+====================================================================
+INSTRUCTIVO PARTE MOVIL (APK ANDROID) - BALLERINAS GLISANGELI
+====================================================================
+
+1. COMO PROBAR LA APP MOVIL EN LOCAL (OPCIONAL)
+--------------------------------------------------------------------
+1) Abre una terminal dentro de "ballerinas-movil".
+2) Instala dependencias:
+     npm.cmd install   (Windows PowerShell)
+     npm install       (Mac / Linux / CMD)
+3) Inicia el servidor:
+     npm.cmd run dev   (o npm run dev)
+4) Abre http://localhost:5173/ en modo movil (F12 en navegador).
+
+
+2. COMO GENERAR EL APK EN GITHUB ACTIONS (SIN ANDROID STUDIO)
+--------------------------------------------------------------------
+1) Uno de los integrantes del equipo sube la carpeta "ballerinas-movil"
+   completa a un repositorio de GitHub usando Git (para incluir la
+   carpeta oculta .github/workflows/build-apk.yml):
+     git init
+     git add .
+     git commit -m "App movil BallerinaS con Capacitor"
+     git branch -M main
+     git remote add origin https://github.com/TU_USUARIO/ballerinas-movil.git
+     git push -u origin main
+
+2) En GitHub, entra a la pestana "Actions".
+3) Abre el workflow "Compilar APK Android (BallerinaS)" cuando termine
+   en verde.
+4) En la seccion "Artifacts", descarga "BallerinaS-Glisangeli-APK".
+5) Descomprime el archivo e instala "app-debug.apk" en tu celular
+   Android.

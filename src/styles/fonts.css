@@ -1,0 +1,53 @@
+/* ==========================================================================
+   BallerinaS · Configuración Tipográfica (@font-face + fallbacks Google Fonts)
+   Coloca los archivos de fuente en /public/assets/fonts/ cuando estén listos:
+   - Wallington (Logo / Marca)
+   - Coves (Títulos H1 ~32px, H2 ~24px, H3 ~18px)
+   - Kano (Texto general / formularios / menús 14px–16px)
+   ========================================================================== */
+
+@font-face {
+  font-family: 'Wallington';
+  src:
+    url('/assets/fonts/Wallington.woff2') format('woff2'),
+    url('/assets/fonts/Wallington.woff') format('woff'),
+    url('/assets/fonts/Wallington.ttf') format('truetype'),
+    url('/assets/fonts/Wallington.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Coves';
+  src:
+    url('/assets/fonts/Coves-Light.woff2') format('woff2'),
+    url('/assets/fonts/Coves-Light.otf') format('opentype'),
+    url('/assets/fonts/Coves.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Coves';
+  src:
+    url('/assets/fonts/Coves-Bold.woff2') format('woff2'),
+    url('/assets/fonts/Coves-Bold.otf') format('opentype'),
+    url('/assets/fonts/Coves-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Kano';
+  src:
+    url('/assets/fonts/Kano.woff2') format('woff2'),
+    url('/assets/fonts/Kano.woff') format('woff'),
+    url('/assets/fonts/Kano.otf') format('opentype'),
+    url('/assets/fonts/Kano.ttf') format('truetype');
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
